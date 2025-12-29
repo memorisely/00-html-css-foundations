@@ -1,0 +1,283 @@
+/* ============================================
+   CSS Reset & Base Styles
+   ============================================ */
+
+/* This removes default browser styling so we start with a clean slate */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* The box-sizing property makes padding and borders count inside the element's width */
+/* This prevents elements from being wider than expected when you add padding */
+
+/* ============================================
+   Typography
+   ============================================ */
+
+/* Base font settings apply to the entire page */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+/* Line-height controls spacing between lines - 1.6 makes text easier to read */
+
+/* Headings get progressively smaller to show hierarchy */
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Paragraphs need space below them so text doesn't feel cramped */
+p {
+    margin-bottom: 1rem;
+}
+
+/* ============================================
+   Container
+   ============================================ */
+
+/* This class limits content width and centers it on the page */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* max-width prevents content from being too wide on large screens */
+/* margin: 0 auto centers the container horizontally */
+/* padding adds space on the sides so content doesn't touch screen edges */
+
+/* ============================================
+   Header
+   ============================================ */
+
+/* The header sits at the top and stays visible as users scroll */
+.site-header {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 1rem 0;
+}
+
+/* Padding adds space inside the header so content doesn't touch edges */
+
+/* This flexbox layout puts the logo and navigation side by side */
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* display: flex makes children sit in a row */
+/* justify-content: space-between pushes logo left and nav right */
+/* align-items: center vertically centers items */
+
+/* Remove default list styling from navigation */
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+/* list-style: none removes bullet points */
+/* display: flex makes links sit in a row */
+/* gap adds space between each link */
+
+/* Style navigation links to look clickable */
+.main-nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+/* text-decoration: none removes underline */
+/* padding makes links easier to click */
+/* border-radius rounds the corners */
+/* transition makes color change smooth on hover */
+
+.main-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Hover state gives visual feedback when users move mouse over links */
+
+/* ============================================
+   Hero Section
+   ============================================ */
+
+/* The hero section is the first thing users see - make it stand out */
+.hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+/* linear-gradient creates a colorful background */
+/* padding adds vertical space so content has room to breathe */
+/* text-align: center centers the text horizontally */
+
+.hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+/* Larger font size makes the headline prominent */
+
+.hero-text {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* max-width prevents text from being too wide and hard to read */
+/* margin-left/right: auto centers the paragraph */
+
+/* ============================================
+   Buttons
+   ============================================ */
+
+/* Buttons should look clickable and stand out from regular text */
+.button {
+    display: inline-block;
+    background-color: #fff;
+    color: #667eea;
+    padding: 0.75rem 2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* display: inline-block lets us add padding and margin */
+/* padding makes button large enough to click easily */
+/* border-radius rounds corners for modern look */
+/* font-weight: 600 makes text slightly bold */
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* transform moves button up slightly on hover */
+/* box-shadow adds depth so button appears to lift */
+
+/* ============================================
+   Main Content
+   ============================================ */
+
+/* Main content area needs space from header and footer */
+.main-content {
+    padding: 4rem 0;
+}
+
+/* Vertical padding creates breathing room between sections */
+
+/* ============================================
+   Content Sections
+   ============================================ */
+
+/* Each content section needs space and clear separation */
+.content-section {
+    margin-bottom: 4rem;
+}
+
+/* margin-bottom creates space between sections */
+
+.content-section h2 {
+    color: #2c3e50;
+    border-bottom: 3px solid #667eea;
+    padding-bottom: 0.5rem;
+}
+
+/* border-bottom adds a colored line under headings for visual interest */
+/* padding-bottom adds space between text and line */
+
+/* ============================================
+   Cards
+   ============================================ */
+
+/* Cards container uses flexbox to arrange cards in a row */
+.cards {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+/* display: flex arranges cards horizontally */
+/* gap adds space between cards */
+/* flex-wrap: wrap lets cards move to new line on small screens */
+
+/* Each card is a container for related information */
+.card {
+    flex: 1;
+    min-width: 250px;
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* flex: 1 makes cards grow to fill available space equally */
+/* min-width prevents cards from being too narrow */
+/* background-color gives cards a subtle background */
+/* padding adds space inside cards */
+/* border-radius rounds corners */
+/* box-shadow adds depth so cards appear to float above page */
+
+.card h3 {
+    color: #667eea;
+    margin-bottom: 1rem;
+}
+
+/* Color matches theme for consistency */
+
+.card p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+/* Lighter text color for less emphasis */
+/* margin-bottom: 0 removes extra space at bottom */
+
+/* ============================================
+   Footer
+   ============================================ */
+
+/* Footer sits at bottom and provides secondary information */
+.site-footer {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+/* Background matches header for visual consistency */
+/* padding adds vertical space */
+/* text-align: center centers footer text */
+
+.site-footer p {
+    margin-bottom: 0;
+}
+
+/* Remove bottom margin from last paragraph */
+

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- This section contains information about the page that browsers and search engines use -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS Foundations</title>
+    <!-- This links our CSS file so the browser knows to apply our styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- The header appears at the top of every page and contains navigation -->
+    <header class="site-header">
+        <!-- This container limits the width so content doesn't stretch too wide on large screens -->
+        <div class="container">
+            <!-- The logo or site name goes here -->
+            <div class="logo">
+                <h1>My Website</h1>
+            </div>
+            <!-- Navigation links help users move between sections or pages -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- The hero section is the first thing users see - it makes a strong first impression -->
+    <section class="hero" id="home">
+        <div class="container">
+            <!-- The main headline tells users what this page is about -->
+            <h2 class="hero-title">Welcome to HTML & CSS Foundations</h2>
+            <!-- This supporting text provides more context -->
+            <p class="hero-text">Learn to build beautiful web pages using semantic HTML and well-organized CSS.</p>
+            <!-- A call-to-action button invites users to take the next step -->
+            <a href="#about" class="button">Get Started</a>
+        </div>
+    </section>
+
+    <!-- This section contains the main content of the page -->
+    <main class="main-content">
+        <!-- The container keeps content from being too wide on large screens -->
+        <div class="container">
+            
+            <!-- This section explains what the page or service is about -->
+            <section class="content-section" id="about">
+                <h2>About This Project</h2>
+                <!-- Paragraphs break up text into readable chunks -->
+                <p>This page demonstrates how to structure content using semantic HTML elements. Each section has a clear purpose and uses meaningful tags.</p>
+                <p>Semantic HTML helps screen readers understand your content and makes your code easier to maintain. Instead of just using divs everywhere, we use elements like header, nav, section, and footer.</p>
+            </section>
+
+            <!-- This section showcases different features or services -->
+            <section class="content-section" id="services">
+                <h2>What You'll Learn</h2>
+                <!-- This container will hold multiple cards in a row using flexbox -->
+                <div class="cards">
+                    <!-- Each card represents one feature or topic -->
+                    <div class="card">
+                        <h3>HTML Structure</h3>
+                        <p>Learn how to organize content with semantic HTML elements that describe what they contain.</p>
+                    </div>
+                    <div class="card">
+                        <h3>CSS Layout</h3>
+                        <p>Master flexbox and grid to create responsive layouts that work on all screen sizes.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Styling Basics</h3>
+                        <p>Understand how to use colors, typography, and spacing to create visually appealing pages.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- This section provides contact information or a way to get in touch -->
+            <section class="content-section" id="contact">
+                <h2>Get in Touch</h2>
+                <p>If you have questions about HTML and CSS, feel free to reach out. Learning web development is a journey, and every expert was once a beginner.</p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- The footer appears at the bottom and contains secondary information -->
+    <footer class="site-footer">
+        <div class="container">
+            <!-- Footer content like copyright or additional links -->
+            <p>&copy; 2024 My Website. Built with HTML & CSS.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
